@@ -1,0 +1,13 @@
+table{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid black;
+}
+body{
+    background-color: hotpink;
+}
+button.submit{
+    background-color: red;
+}
